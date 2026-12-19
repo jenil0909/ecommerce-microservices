@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AmplicodeJpaDataSourceConfig">
+    <data-sources>
+      <data-source id="ef90a496-109c-46b4-a462-d710dfa98782" name="inventoryDB" url="jdbc:mysql://localhost:3306/inventoryDB" driverClass="com.mysql.cj.jdbc.Driver" />
+    </data-sources>
+    <option name="preferredDataSourceId" value="ef90a496-109c-46b4-a462-d710dfa98782" />
+  </component>
+</project>
